@@ -1,21 +1,34 @@
 # Barber Revenue Analytics System
 
-**Status:** In Development
+**Status:** In Development — Excel Prototype Completed
 
 ## Project Overview
 
-A real-world analytics project designed to help an independent barber track revenue and tips in one centralized system.
+A real-world analytics project designed to help a high-income barber who receives payments through Square, Zelle, Apple Cash, and cash and struggles to track his overall earnings.
 
-## Business Problem
+The goal is to centralize payment data, automate revenue tracking, and provide meaningful financial insights.
 
-The barber receives payments through Square, Zelle, Apple Cash, and cash, making it difficult to track total earnings. The system aims to consolidate these payments while separating barber revenue from unrelated transactions.
+## Current Features
+
+- Revenue and tip tracking
+- Payment method analysis
+- Daily digital and weekly combined revenue reporting
+- Separation of business and unrelated transactions
+- Automatically updating revenue calculations
+
+## Technical Skills
+
+- Excel formulas 
+- Structured tables and data validation
+- PivotTables and data visualization
+- Data organization and formula testing
 
 ## Tools and Technologies
 
-- Excel — Current
+- Excel — Completed prototype
 - SQL — Planned
 - Power BI — Planned
-- GitHub — Project documentation and version control
+- Payment integration and automation — Planned
 
 
 
