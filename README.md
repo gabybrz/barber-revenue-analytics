@@ -1,6 +1,6 @@
 # Barber Revenue Analytics System
 
-**Status:** In Development — Excel Prototype Completed
+**Status:** In Development — Excel Prototype and SQL Analysis Completed
 
 ## Project Overview
 
@@ -25,10 +25,14 @@ The goal is to centralize payment data, automate revenue tracking, and provide m
 
 ## Tools and Technologies
 
-- Excel — Completed prototype
-- SQL — Planned
+- Excel 
+- SQL 
 - Power BI — Planned
 - Payment integration and automation — Planned
+
+  ## Learning Objectives
+
+Through this project, I am developing an understanding of how different data systems work individually and connect with one another. My goal is to gain hands-on experience with the full data workflow, from data collection and storage to analysis, visualization, and eventually automation.
 
 
 
