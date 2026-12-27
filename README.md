@@ -30,7 +30,7 @@ The goal is to centralize payment data, automate revenue tracking, and provide m
 - Power BI — Planned
 - Payment integration and automation — Planned
 
-  ## Learning Objectives
+## Learning Objectives
 
 Through this project, I am developing an understanding of how different data systems work individually and connect with one another. My goal is to gain hands-on experience with the full data workflow, from data collection and storage to analysis, visualization, and eventually automation.
 
